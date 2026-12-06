@@ -3,17 +3,10 @@ using UnityEngine.InputSystem;
 
 public class NotesDouble : Notes
 {
-    [SerializeField] private TapTarget leftButtonTap;
-
     protected override void Start()
     {
         base.Start();
         points = 200;
-
-        if (leftButtonTap == null)
-        {
-            leftButtonTap = FindTapTargetByName("LeftButton");
-        }
     }
 
     protected override void Update()
@@ -30,17 +23,11 @@ public class NotesDouble : Notes
         bool fHold = Keyboard.current != null && Keyboard.current.fKey.isPressed;
 
         bool primaryDown = spaceDown || mouseDown;
-        bool primaryHold = spaceHold || mouseDown; // 左クリックは押した瞬間判定（必要なら isPressed にも変更可）
-
+        bool primaryHold = spaceHold || mouseDown;
         bool isBrowserCombo = (primaryHold && fDown) || (primaryDown && fHold);
 
-        // スマホ用：LineMain と LeftButton のどちらか押下中に、もう片方を押したとき
-        bool lineMainDown = lineMainTap != null && lineMainTap.PressedThisFrame;
-        bool lineMainHold = lineMainTap != null && lineMainTap.IsPressed;
-        bool leftBtnDown = leftButtonTap != null && leftButtonTap.PressedThisFrame;
-        bool leftBtnHold = leftButtonTap != null && leftButtonTap.IsPressed;
-
-        bool isMobileCombo = (lineMainHold && leftBtnDown) || (lineMainDown && leftBtnHold);
+        // スマホ用：LineMain と LeftButton のどちらかを押したあと、もう片方を押したとき
+        bool isMobileCombo = InputReceiver.Instance != null && InputReceiver.Instance.IsMobileDoubleTriggered();
 
         if (isBrowserCombo || isMobileCombo)
         {
