@@ -1,7 +1,7 @@
 # 「Will You Play the Music?」
 ## 概要
 <img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame01" src="https://github.com/user-attachments/assets/ecc56889-4dad-4ce9-944a-8e435d760dde" />
-<img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame04" src="https://github.com/user-attachments/assets/ef86149b-a66a-4e77-a1bd-a6270fe95ff7" />  
+<img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame04" src="https://github.com/user-attachments/assets/ef86149b-a66a-4e77-a1bd-a6270fe95ff7" />   
 <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame02" src="https://github.com/user-attachments/assets/62572a07-aaf7-4a83-97ae-b0d45533b798" />
 <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame03" src="https://github.com/user-attachments/assets/e7872e15-26ba-4f58-b1a9-ea0d9b5d3f34" />
 <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame05" src="https://github.com/user-attachments/assets/a126228e-8fe5-4167-9f53-bd7e1f480923" />
@@ -58,6 +58,9 @@
 ・ハイスコア更新機能等、ユーザー体験をさらに高めるためのブラッシュアップ
   
 ## ライセンス  
+■Unity Asset Store  
+Action Soundtrack MP3　https://assetstore.unity.com/packages/audio/music/orchestral/action-soundtrack-mp3-70362  
+  
+■生成AI(Gemini)  
 ・曲選択時の音楽ジャケット画像  
 ・音楽アセット  
-これらに生成AIを使用  
