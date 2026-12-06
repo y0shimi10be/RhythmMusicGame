@@ -102,8 +102,8 @@ GameObject:
   - component: {fileID: 6898371411818015969}
   - component: {fileID: 4754792582612221498}
   - component: {fileID: 8356783589190287519}
-  - component: {fileID: 5767938238913303505}
   - component: {fileID: 72696154499213507}
+  - component: {fileID: 5767938238913303505}
   m_Layer: 0
   m_Name: NotesPrefab
   m_TagString: Untagged
@@ -235,20 +235,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.7, y: 0.7}
   m_EdgeRadius: 0
---- !u!114 &5767938238913303505
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1105231058309245357}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 37c6ccb132d3f95418c6254f58cdce8c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NotesTest
-  speed: 10
-  points: 100
 --- !u!95 &72696154499213507
 Animator:
   serializedVersion: 7
@@ -271,6 +257,21 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5767938238913303505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1105231058309245357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37c6ccb132d3f95418c6254f58cdce8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NotesTest
+  speed: 10
+  points: 100
+  lineMainTap: {fileID: 0}
 --- !u!1 &7353305676387346952
 GameObject:
   m_ObjectHideFlags: 0

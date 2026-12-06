@@ -5,10 +5,11 @@ public class Notes : MonoBehaviour
 {
     [SerializeField] protected float speed = 10f;
     [SerializeField] protected int points = 100;
+    [SerializeField] protected TapTarget lineMainTap; // インスペクターでLineMainをセット可能
     protected int directions = 1; // ノーツの進行方向(正数は右方向、負数は左方向)
     protected Animator animator;
     protected bool isStopped = false; // 停止状態を管理するフラグ
-    protected bool isJudged = false; // 判定済みかどうかをを管理するフラグ
+    protected bool isJudged = false; // 判定済みかどうかを管理するフラグ
     protected bool isInGood = false;
     protected bool isInBad = false;
 
@@ -17,15 +18,24 @@ public class Notes : MonoBehaviour
     protected virtual void Start()
     {
         animator = GetComponent<Animator>();
+
+        if (lineMainTap == null)
+        {
+            lineMainTap = FindTapTargetByName("LineMain");
+        }
     }
 
-    protected virtual void Update()
+protected virtual void Update()
     {
         if (isStopped) return;
 
         MoveAndDestroy();
 
-        if (Keyboard.current.spaceKey.wasPressedThisFrame || Mouse.current.leftButton.wasPressedThisFrame)
+        bool isSpacePressed = Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame;
+        bool isMousePressed = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
+        bool isLineMainTapped = lineMainTap != null && lineMainTap.PressedThisFrame;
+
+        if (isMousePressed || isSpacePressed || isLineMainTapped)
         {
             JudgeInput();
         }
@@ -35,7 +45,13 @@ public class Notes : MonoBehaviour
         }
     }
 
-    protected void MoveAndDestroy() // 移動と画面外削除の処理
+    protected TapTarget FindTapTargetByName(string objectName)
+    {
+        GameObject obj = GameObject.Find(objectName);
+        return obj != null ? obj.GetComponent<TapTarget>() : null;
+    }
+
+    protected void MoveAndDestroy()
     {
         transform.Translate(speed * directions * Time.deltaTime, 0, 0);
 
@@ -60,7 +76,7 @@ public class Notes : MonoBehaviour
 
             Debug.Log("hit!");
 
-            Destroy(gameObject, 1f); // 1秒後にオブジェクトを削除
+            Destroy(gameObject, 1f);
         }
     }
 
@@ -79,10 +95,12 @@ public class Notes : MonoBehaviour
         if (other.CompareTag("JudgArea")) isInGood = true;
     }
 
-
     protected void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("JudgArea")) isInBad = true;
+        if (other.CompareTag("JudgArea"))
+        {
+            isInGood = false;
+            isInBad = true;
+        }
     }
-
 }

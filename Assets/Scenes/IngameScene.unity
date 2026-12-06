@@ -1592,11 +1592,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2824979766695035510, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 50
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 2824979766695035510, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 50
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 4108064857386186716, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_Sprite
@@ -1648,11 +1648,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5829235453906031501, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 120
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 5829235453906031501, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 120
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 5829235453906031501, guid: 1f31e60ab1100ef46a9fded1f2a544a2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2115,6 +2115,7 @@ GameObject:
   - component: {fileID: 908678662}
   - component: {fileID: 908678661}
   - component: {fileID: 908678660}
+  - component: {fileID: 908678663}
   m_Layer: 5
   m_Name: LineMain
   m_TagString: Untagged
@@ -2160,7 +2161,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -2199,7 +2200,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
+  m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -2223,6 +2224,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 908678658}
   m_CullTransparentMesh: 1
+--- !u!114 &908678663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 908678658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd8d47b6f1d893246b4909b1fbe60ae1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TapTarget
 --- !u!1 &956275269
 GameObject:
   m_ObjectHideFlags: 0
@@ -3573,7 +3586,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_TargetDisplay: 0
 --- !u!224 &1572777752
 RectTransform:
@@ -3623,6 +3636,7 @@ GameObject:
   - component: {fileID: 1598013813}
   - component: {fileID: 1598013812}
   - component: {fileID: 1598013811}
+  - component: {fileID: 1598013814}
   m_Layer: 5
   m_Name: LeftButton
   m_TagString: Untagged
@@ -3668,7 +3682,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -3731,6 +3745,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1598013809}
   m_CullTransparentMesh: 1
+--- !u!114 &1598013814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598013809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd8d47b6f1d893246b4909b1fbe60ae1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TapTarget
 --- !u!1 &1648674380
 GameObject:
   m_ObjectHideFlags: 0
