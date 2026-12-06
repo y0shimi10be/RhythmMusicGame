@@ -1,0 +1,685 @@
+{
+    "musicTitle": "Midnight_Bloom",
+    "notes": [
+        {
+            "time": 0.3,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 0.613151550292969,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 1.0013151550292969,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 1.429319715499878,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 1.6986621856689455,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 2.629319667816162,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 3.0399773120880129,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 3.4079818725585939,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 3.7973241806030275,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 4.218662261962891,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 4.6079816818237309,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 4.9813151359558109,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 5.397324085235596,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 5.786643981933594,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 6.1813154220581059,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 6.597324371337891,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 7.039977550506592,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 7.418662071228027,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 7.818662166595459,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 8.21866226196289,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 8.54931926727295,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 8.959977149963379,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 9.359977722167969,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 9.779977035522461,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 10.62932014465332,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 11.407981872558594,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 12.618661880493164,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 12.970657348632813,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 13.38664436340332,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 13.727981567382813,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 14.106643676757813,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 14.54931926727295,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 14.981315612792969,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 15.407981872558594,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 15.8186616897583,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 16.186643600463868,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 16.581315994262697,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 16.959978103637697,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 17.349319458007814,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 17.749319076538087,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 18.138662338256837,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 18.55997657775879,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 18.986644744873048,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 19.54131507873535,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 20.159976959228517,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 20.938661575317384,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 21.738662719726564,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 22.581315994262697,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 24.266643524169923,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 25.770658493041993,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 26.138662338256837,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 26.55997657775879,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 26.927982330322267,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 27.35997772216797,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 27.786643981933595,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 28.186643600463868,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 28.57065773010254,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 28.986644744873048,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 29.370656967163087,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 29.770658493041993,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 30.170658111572267,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 30.57065773010254,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 30.959978103637697,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 31.381315231323243,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 31.749319076538087,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 32.25065612792969,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 32.58664321899414,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 32.97065734863281,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 33.38664245605469,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 33.786643981933597,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 34.20798110961914,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 34.60798263549805,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 34.98664474487305,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 35.407981872558597,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 35.8079833984375,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 36.1866455078125,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 36.60798263549805,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 36.938663482666019,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 37.418663024902347,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 37.8399772644043,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 38.1866455078125,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 38.570655822753909,
+            "lane": 2,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 38.9973258972168,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 39.38664245605469,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 39.797325134277347,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 40.357322692871097,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 40.709320068359378,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 41.0506591796875,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 41.418663024902347,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 41.98931884765625,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 42.29866027832031,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 42.66131591796875,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 42.9973258972168,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 43.407981872558597,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 43.75997543334961,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 44.197322845458987,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 44.58131408691406,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 44.98664474487305,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 45.466644287109378,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 45.8399772644043,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 46.20798110961914,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 46.6186637878418,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 46.9973258972168,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 47.43997573852539,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 47.786643981933597,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 48.18131637573242,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 48.66131591796875,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 48.9973258972168,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 49.34931945800781,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 49.88798141479492,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 50.20265197753906,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 50.59732437133789,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 51.098663330078128,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 51.43997573852539,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 51.781314849853519,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 52.159976959228519,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 52.53866195678711,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 52.95997619628906,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 53.338661193847659,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 53.74932098388672,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 54.1386604309082,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 54.53866195678711,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 54.927982330322269,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 55.327980041503909,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 55.72798156738281,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 56.12798309326172,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 56.5173225402832,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 56.949317932128909,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 57.317325592041019,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 57.8079833984375,
+            "lane": 0,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 58.14931869506836,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 58.55997848510742,
+            "lane": 2,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 58.949317932128909,
+            "lane": 1,
+            "isDoubleNotes": false
+        },
+        {
+            "time": 59.4293212890625,
+            "lane": 0,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 60.197322845458987,
+            "lane": 1,
+            "isDoubleNotes": true
+        },
+        {
+            "time": 61.01866149902344,
+            "lane": 2,
+            "isDoubleNotes": true
+        }
+    ]
+}
