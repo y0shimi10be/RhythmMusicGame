@@ -1,13 +1,35 @@
 # 「Will You Play the Music?」
 ## 概要
-<img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame01" src="https://github.com/user-attachments/assets/ecc56889-4dad-4ce9-944a-8e435d760dde" />
-<img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame04" src="https://github.com/user-attachments/assets/ef86149b-a66a-4e77-a1bd-a6270fe95ff7" />   
-<img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame02" src="https://github.com/user-attachments/assets/62572a07-aaf7-4a83-97ae-b0d45533b798" />
-<img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame03" src="https://github.com/user-attachments/assets/e7872e15-26ba-4f58-b1a9-ea0d9b5d3f34" />
-<img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame05" src="https://github.com/user-attachments/assets/a126228e-8fe5-4167-9f53-bd7e1f480923" />
 
-シンプル操作でクラシカルなピアノ系音楽を演奏する音楽ゲーム
+シンプル操作でクラシカルなピアノ系音楽を演奏する音楽ゲーム  
+<table>
+  <tr>
+    <td align="center">
+       <img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame01" src="https://github.com/user-attachments/assets/ecc56889-4dad-4ce9-944a-8e435d760dde" />
+    </td>
+    <td align="center">
+     <img width="500" height="279" alt="README_ScreenShot_RhythmMusicGame04" src="https://github.com/user-attachments/assets/ef86149b-a66a-4e77-a1bd-a6270fe95ff7" />   
+    </td>
+  </tr>
+</table>
+
+
   
+<table>
+  <tr>
+    <td align="center">
+       <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame02" src="https://github.com/user-attachments/assets/62572a07-aaf7-4a83-97ae-b0d45533b798" />
+    </td>
+    <td align="center">
+     <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame03" src="https://github.com/user-attachments/assets/e7872e15-26ba-4f58-b1a9-ea0d9b5d3f34" />
+    </td>
+    <td align="center">
+      <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame05" src="https://github.com/user-attachments/assets/a126228e-8fe5-4167-9f53-bd7e1f480923" />
+    </td>
+  </tr>
+</table>
+
+
 ## 制作者情報 <a id="author-info"></a>
 
 | 項目 | 内容 |
@@ -26,8 +48,18 @@
 - その他: GitHub, Figma, Adobe Photoshop, Adobe Media Encoder
 
 ## なぜ作ったのか(動機・課題意識)
-<img width="500" height="333" alt="Presentation01" src="https://github.com/user-attachments/assets/55ebea92-0c2e-4dd0-9d49-b506a3d3bfd8" />
-<img width="500" height="333" alt="Presentation02" src="https://github.com/user-attachments/assets/4953684a-ad86-4f00-8f4b-4ac69ff74ff3" />
+<table>
+  <tr>
+    <td align="center">
+       <img width="500" height="333" alt="Presentation01" src="https://github.com/user-attachments/assets/55ebea92-0c2e-4dd0-9d49-b506a3d3bfd8" />
+    </td>
+    <td align="center">
+     <img width="500" height="333" alt="Presentation02" src="https://github.com/user-attachments/assets/4953684a-ad86-4f00-8f4b-4ac69ff74ff3" />
+    </td>
+  </tr>
+</table>
+
+
 
 スマートフォンの大型化に伴い、手が小さいと画面中央のノーツに指が届きにくいという課題が発生した。  
 そこで、タップ箇所を画面の左右端に配置する設計にすることで、より多くの方が遊びやすいゲームを実現した。
