@@ -6,7 +6,7 @@
 <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame03" src="https://github.com/user-attachments/assets/e7872e15-26ba-4f58-b1a9-ea0d9b5d3f34" />
 <img width="333" height="186" alt="README_ScreenShot_RhythmMusicGame05" src="https://github.com/user-attachments/assets/a126228e-8fe5-4167-9f53-bd7e1f480923" />
 
-手が小さい人でも遊びやすい音楽ゲームを目指して制作しました。  
+シンプル操作でクラシカルなピアノ系音楽を演奏する音楽ゲーム
   
 ## 制作者情報 <a id="author-info"></a>
 
@@ -15,7 +15,7 @@
 | **制作者名** | 戸邉 良美 |
 | **リポジトリ名** | RhythmMusicGame |
 | **GitHub URL** | https://github.com/y0shimi10be/RhythmMusicGame |
-| **作成日** | 2026/11/16～2026/12/06|
+| **作成日** | 2026/11/16～2026/12/08|
 | **Unity バージョン** | Unity 6（URP） |
 
 ---
@@ -26,22 +26,30 @@
 - その他: GitHub, Figma, Adobe Photoshop, Adobe Media Encoder
 
 ## なぜ作ったのか(動機・課題意識)
-年々デバイス(スマートフォン)の本体サイズが大きくなるにつれ、  
-手が小さいので画面中央のノーツに手が届かなくなってしまった(本体サイズの影響でミスが増えた)。  
-それを解決するためタップする箇所を画面の左右端にすることで、より多くの人が遊びやすいゲームを作ろうと考えた。
+<img width="500" height="333" alt="Presentation01" src="https://github.com/user-attachments/assets/55ebea92-0c2e-4dd0-9d49-b506a3d3bfd8" />
+<img width="500" height="333" alt="Presentation02" src="https://github.com/user-attachments/assets/4953684a-ad86-4f00-8f4b-4ac69ff74ff3" />
+
+スマートフォンの大型化に伴い、手が小さいと画面中央のノーツに指が届きにくいという課題が発生した。  
+そこで、タップ箇所を画面の左右端に配置する設計にすることで、より多くの方が遊びやすいゲームを実現した。
   
 ## 起動方法
-・Unityでこのプロジェクトを開き、Assets/ScenesのTitleSceneを開いて、再生ボタンを押す。  
-・次のURLから起動する https://unityroom.com/games/will_you_play_the_music
+・Unityでこのプロジェクトを開き、Assets/ScenesのTitleSceneを開いて、再生ボタンを押す。　◎推奨  
+・次のunityroomのURLから起動する https://unityroom.com/games/will_you_play_the_music  
+　※プラットフォームの仕様上、PCブラウザからは問題なくプレイできますが、スマートフォンではボタンが反応しづらい場合がございます    
   
 ## 操作方法   
-■ブラウザ版  
-画面右の判定ラインにノーツが到達した時に、  
-・通常ノーツ(金)：Spaceキーor左クリック  
-・ダブルタップノーツ(透明)：Spaceキーor左クリック + Fキー  
-■スマホ版  
-・通常ノーツ(金)：画面右の判定ラインをタップ  
-・ダブルタップノーツ(透明)：画面右の判定ラインと、画面左のボタンを同時にタップ  
+<img width="1100" height="160" alt="ImageHowToPC_NoShadow" src="https://github.com/user-attachments/assets/e39bf5cb-c2b6-4a5e-b9b2-59e204a9b9a1" />     
+<img width="1100" height="160" alt="ImageHowToPhone_NoShadow" src="https://github.com/user-attachments/assets/f0212041-afa1-45c9-a314-58b522ebcca7" />     
+    
+    
+【PCブラウザ版】 画面右の判定ラインにノーツが到達した時に、    
+・通常ノーツ(金)：Spaceキーor左クリック    
+・ダブルタップノーツ(透明)：Spaceキーor左クリック + Fキー    
+    
+【スマートフォン版】 画面右の判定ラインにノーツが到達した時に、   
+・通常ノーツ(金)：画面右の判定ラインをタップ    
+・ダブルタップノーツ(透明)：画面右の判定ラインと、画面左のボタンを同時にタップ    
+
   
 ## 工夫した点・学んだこと 
 ・譜面作成時、保守の属人化や外部ツールの仕様変更やリスクを避けるため、標準機能のTimeLineのみで実装した。  
@@ -55,7 +63,7 @@
 ・譜面データの作成時にタップのタイミングが分かりやすいエディターの作成、  
 　曲データ作成時にJSONデータの読み込み/書き込みで作成出来る機能など、実務でのチームのニーズを踏まえた仕組みの実装  
 ・より簡潔なコード、より適切なオブジェクトへデータを持たせる等のリファクタリング  
-・ハイスコア更新機能等、ユーザー体験をさらに高めるためのブラッシュアップ
+・ハイスコア更新機能など、ユーザー体験をさらに高めるためのブラッシュアップ
   
 ## ライセンス  
 ■Unity Asset Store  
