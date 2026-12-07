@@ -7,6 +7,7 @@ public class NotesRecord // ノーツ1個分を表すクラス
     public float time; // 叩く時刻
     public int lane; // レーン番号(上から0～2)
     public bool isDoubleNotes; // ダブルタップノーツか否か
+    public int notesCount; // 何番目に生成されたノーツか
 }
 
 

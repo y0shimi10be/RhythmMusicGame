@@ -37,13 +37,13 @@ public class NotesRecorder : MonoBehaviour
         //if (Keyboard.current.fKey.wasPressedThisFrame) Record(true);
 
         // レーン位置を指定して生成
-        if (Keyboard.current.jKey.wasPressedThisFrame) Record(0,false); // 0番目/通常
-        if (Keyboard.current.kKey.wasPressedThisFrame) Record(1,false); // 1番目/通常
-        if (Keyboard.current.lKey.wasPressedThisFrame) Record(2,false); // 2番目/通常
+        if (Keyboard.current.jKey.wasPressedThisFrame) Record(0, false); // 0番目/通常
+        if (Keyboard.current.kKey.wasPressedThisFrame) Record(1, false); // 1番目/通常
+        if (Keyboard.current.lKey.wasPressedThisFrame) Record(2, false); // 2番目/通常
 
-        if (Keyboard.current.uKey.wasPressedThisFrame) Record(0,true); // 0番目/ダブル
-        if (Keyboard.current.iKey.wasPressedThisFrame) Record(1,true); // 1番目/ダブル
-        if (Keyboard.current.oKey.wasPressedThisFrame) Record(2,true); // 2番目/ダブル
+        if (Keyboard.current.uKey.wasPressedThisFrame) Record(0, true); // 0番目/ダブル
+        if (Keyboard.current.iKey.wasPressedThisFrame) Record(1, true); // 1番目/ダブル
+        if (Keyboard.current.oKey.wasPressedThisFrame) Record(2, true); // 2番目/ダブル
 
         if (audioSource.isPlaying) wasPlaying = true;
 
@@ -54,13 +54,14 @@ public class NotesRecorder : MonoBehaviour
         }
     }
 
-    void Record(int targetLane,bool isDoubleNotes)
+    void Record(int targetLane, bool isDoubleNotes)
     {
         var note = new NotesRecord  // new NotesRecordでノーツを作る
         {
             time = audioSource.time - inputDelay,
             lane = targetLane,
-            isDoubleNotes = isDoubleNotes
+            isDoubleNotes = isDoubleNotes,
+            notesCount = chart.notes.Count + 1
         };
 
         chart.notes.Add(note);
@@ -68,7 +69,7 @@ public class NotesRecorder : MonoBehaviour
         // レーン指定なし(上から順)の場合
         //nextLane = (nextLane + 1) % laneCount; // 0120120..の順で回す
 
-        Debug.Log($"{note.time:F2}秒、レーン{note.lane}、{(isDoubleNotes ? "ダブル" : "通常")}");
+        Debug.Log($"{note.time:F2}秒、レーン{note.lane}、{(isDoubleNotes ? "ダブル" : "通常")}、{chart.notes.Count}個目");
     }
 
     void Save()

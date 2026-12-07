@@ -24,6 +24,7 @@ public class MusicSwitcher : MonoBehaviour
         public MusicLevel musicLevel; // 難易度
         public AudioClip audioClip; // 曲の音声データ（セット用）
         public TimelineAsset timeline; // タイムラインデータ
+        public TextAsset chart; // NotesRecorderで保存したJson
     }
 
     [Header("UIの要素")]

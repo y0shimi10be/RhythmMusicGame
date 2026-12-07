@@ -11638,6 +11638,7 @@ MonoBehaviour:
     musicLevel: 0
     audioClip: {fileID: 8300000, guid: 9459dd389def3eb43a42fb8dec2ffcd7, type: 3}
     timeline: {fileID: 11400000, guid: 6f958110b428ccf4c81a37a1329daeca, type: 2}
+    chart: {fileID: 0}
   - musicTitle: Reinforcement
     artistName: Andrew Sitkov Music
     playTime: 01:00
@@ -11645,6 +11646,15 @@ MonoBehaviour:
     musicLevel: 1
     audioClip: {fileID: 8300000, guid: c381a8504bc3e3b4ca74d84c0ace93e9, type: 3}
     timeline: {fileID: 11400000, guid: e6a2f4d492b26924c8e8b1064e474786, type: 2}
+    chart: {fileID: 0}
+  - musicTitle: Midnight Bloom
+    artistName: AI(Gemini)
+    playTime: 01:00
+    jacketImage: {fileID: 21300000, guid: cdc73469d7d6c2b46897d7437255d4d1, type: 3}
+    musicLevel: 2
+    audioClip: {fileID: 8300000, guid: d45b046780feabe48b744fc3c62364a7, type: 3}
+    timeline: {fileID: 11400000, guid: c9643a2b55b13834a85966afc91f3f24, type: 2}
+    chart: {fileID: 4900000, guid: 625c685cefd480641b76d71df88707be, type: 3}
 --- !u!82 &1992977547
 AudioSource:
   m_ObjectHideFlags: 0

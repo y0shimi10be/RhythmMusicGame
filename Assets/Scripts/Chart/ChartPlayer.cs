@@ -19,6 +19,12 @@ public class ChartPlayer : MonoBehaviour
 
     void Start()
     {
+        // chartJsonに譜面がアタッチされていれば再生する
+        // TimeLineDirectorのif (!MusicDecider.HasSelectedMusic)～と同じ考え方
+        if (MusicDecider.HasSelectedMusic)
+        {
+            chartJson = MusicDecider.SelectedMusic.chart;
+        }
         // 譜面が設定されていなければ何もしない(Signalで作った曲はそのまま遊べる)
         if (chartJson == null) return;
 
