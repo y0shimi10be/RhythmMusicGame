@@ -69,6 +69,10 @@
 ・次のunityroomのURLから起動する https://unityroom.com/games/will_you_play_the_music  
 　※プラットフォームの仕様上、PCブラウザからは問題なくプレイできますが、スマートフォンではボタンが反応しづらい場合がございます    
   
+## 動作確認済端末  
+PC：Windows  
+スマートフォン：iPhone15(unityroom)  
+  
 ## 操作方法   
 <img width="1100" height="160" alt="ImageHowToPC_NoShadow" src="https://github.com/user-attachments/assets/e39bf5cb-c2b6-4a5e-b9b2-59e204a9b9a1" />     
 <img width="1100" height="160" alt="ImageHowToPhone_NoShadow" src="https://github.com/user-attachments/assets/f0212041-afa1-45c9-a314-58b522ebcca7" />     
@@ -96,8 +100,12 @@
 　曲データ作成時にJSONデータの読み込み/書き込みで作成出来る機能など、実務でのチームのニーズを踏まえた仕組みの実装  
 ・より簡潔なコード、より適切なオブジェクトへデータを持たせる等のリファクタリング  
 ・ハイスコア更新機能など、ユーザー体験をさらに高めるためのブラッシュアップ
+
   
 ## ライセンス  
+■フォント  
+キウイ丸（Kiwi Maru）　https://fonts.google.com/specimen/Kiwi+Maru
+
 ■Unity Asset Store  
 Action Soundtrack MP3　https://assetstore.unity.com/packages/audio/music/orchestral/action-soundtrack-mp3-70362  
   
